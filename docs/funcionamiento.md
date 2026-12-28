@@ -2,10 +2,12 @@
 
 | Archivo | Función |
 |---|---|
-| `index.html` | Estructura: placa, taquilla (carga), reproductor y plano |
+| `index.html` | Estructura: carga, reproductor, lecciones y vocabulario |
 | `estilo.css` | Aspecto, claro y oscuro |
 | `datos.js` | Índice y audio en IndexedDB; recorte y conversión |
-| `app.js` | Reproductor, modos, plano y teclado |
+| `app.js` | Reproductor, modos, lista de lecciones y teclado |
+| `vocabulario.js` | Apartado Vocabulario y cambio de apartado. Ver `vocabulario.md` |
+| `logo.js`, `logo-*` | Cambio de logo por pasos |
 | `sw.js`, `manifest.webmanifest` | Instalación y uso sin conexión |
 | `herramientas/` | Alineación de frases y prueba automática |
 
@@ -18,8 +20,8 @@
 - Se precarga la lección siguiente y se conservan unas cuatro en memoria.
 
 ## Dos estados
-- **Lectura seguida** (`S.seg`), siempre al abrir una lección: el diálogo de principio a fin y se detiene. En las lecciones 1 a 6 y 8 a 13 es la lectura de corrido que trae el audio; en las demás, título y frases seguidas (`finSeg`). El tren avanza en proporción al tiempo, de modo orientativo.
-- **Parte elegida** (`S.i`), al tocar una parada: título, frase o ejercicio. La barra y el tiempo se refieren solo a esa parte.
+- **Lectura seguida** (`S.seg`), siempre al abrir una lección: el diálogo de principio a fin y se detiene. En las lecciones 1 a 6 y 8 a 13 es la lectura de corrido que trae el audio; en las demás, título y frases seguidas (`finSeg`). La pluma avanza en proporción al tiempo, de modo orientativo.
+- **Parte elegida** (`S.i`), al tocar un número: título, frase o ejercicio. La barra y el tiempo se refieren solo a esa parte.
 
 ## Al acabar la parte elegida
 - **Seguir** (`sigue`): continúa la grabación hasta el final de la lección.

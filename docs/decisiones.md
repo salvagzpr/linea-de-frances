@@ -1,5 +1,13 @@
 # Decisiones
 
+## 28/12/2026, tercera versión
+- **Nombre «Francés»**, petición de Salvador (nota 24 de `notas-aplicaciones`). No se renombra el repositorio: cambiaría la dirección y obligaría a cargar otra vez los audios.
+- **Fuera el metro**, petición de Salvador (nota 25): no le gustan el tren, la línea ni las estaciones. El icono parecía un lobo. Sustituye a la idea visual de la primera versión.
+- **Idea visual, propuesta de Claude:** cuaderno escolar francés. Pauta Seyès, margen rojo, letra de escuela (Playwrite France Moderne, OFL), círculos y vistos buenos en rojo. De noche, pizarra.
+- **Icono:** contorno de Francia con los colores de la bandera, dos de sus propuestas en una. Contorno de Natural Earth, de dominio público.
+- **Vocabulario con el motor de Idiomas:** misma hoja y mismo script, sin copiarlos. Se lee la pestaña «Français» y se busca y guarda con el script que ya usa el widget.
+- **Logo por pasos** (`logo.js`): evita desinstalar. Motivo y método, en `ops/docs/normas/logo-sin-reinstalar.md`.
+
 ## 28/12/2026
 - **Mismo funcionamiento en todas las lecciones:** Salvador avisa de que las opciones cambiaban de una a otra. La causa es el propio audio, que solo en las primeras trae dos lecturas del diálogo. Se retiran las pestañas y la parada «Seguido», y manda la lectura seguida.
 - **El ejercicio solo suena si se elige**, o con «Seguir» desde una frase: petición de Salvador.
