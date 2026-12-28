@@ -2,7 +2,8 @@
 
 ## Automática
 `node herramientas/prueba.js` con Playwright, la carpeta servida en `127.0.0.1:8124` y los dos archivos en `privado/` (`curso.mp3` e `indice-lecciones.json`; esa carpeta no se sube).
-Comprueba la carga, los errores de archivo, el salto de lección y de frase, que las 2.393 marcas empiecen y acaben en silencio y el uso sin conexión.
+`node herramientas/prueba-modos.js`, igual, para la lectura seguida y los cuatro modos.
+La primera comprueba la carga, los errores de archivo, el salto de lección y de frase, que las 2.393 marcas empiecen y acaben en silencio y el uso sin conexión.
 
 ## A mano, en el móvil
 1. Cargar los dos archivos desde Drive.
@@ -12,4 +13,5 @@ Comprueba la carga, los errores de archivo, el salto de lección y de frase, que
 
 ## Resultados
 - 28/12/2026, automática en Chromium a tamaño de móvil: correcta, con el MP3 real.
-- Móvil de Salvador: sin probar.
+- 28/12/2026, segunda versión: automática correcta, con los cuatro modos, repasos, encadenado y uso sin conexión.
+- Móvil de Salvador: primera versión, correcta.

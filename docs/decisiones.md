@@ -1,6 +1,8 @@
 # Decisiones
 
 ## 28/12/2026
+- **Mismo funcionamiento en todas las lecciones:** Salvador avisa de que las opciones cambiaban de una a otra. La causa es el propio audio, que solo en las primeras trae dos lecturas del diálogo. Se retiran las pestañas y la parada «Seguido», y manda la lectura seguida.
+- **El ejercicio solo suena si se elige**, o con «Seguir» desde una frase: petición de Salvador.
 - **Qué es y para qué:** petición de Salvador. Tener el móvil junto al libro, cambiar rápido de audio y hacer los ejercicios.
 - **Idea visual:** el metro de París. Cada semana es una línea, cada lección una parada y cada frase, una estación del trayecto. Placa esmaltada, azulejo biselado y billetes para cargar los archivos.
 - **Aplicación propia en GitHub Pages:** Salvador pide que en Claude quede lo mínimo. Sustituye a la primera versión, que era una página en Claude con los audios dentro.
