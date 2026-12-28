@@ -1,8 +1,11 @@
-# <Nombre del proyecto>
+# Línea de francés
 
-<Qué es, en una frase.>
+Reproductor para estudiar un curso de francés en audio, lección a lección y frase a frase, con aspecto de estación de metro.
 
-Para Claude: empezar por [CLAUDE.md](CLAUDE.md).
+Aplicación: https://salvagzpr.github.io/linea-de-frances/
 
-<!-- Al crear un proyecto con esta plantilla: 1) leer CLAUDE.md de salvagzpr/ops; 2) completar lo que va entre < >;
-3) borrar los .md que no se usen, también del índice; 4) añadir la fila en docs/inventario.md de ops; 5) borrar este comentario. -->
+Solo contiene código: ni audio ni textos del curso. Cada usuario carga en su dispositivo sus propios archivos.
+
+Tipografía Jost, © 2020 The Jost Project Authors, licencia SIL OFL 1.1 (`jost-licencia.txt`).
+
+Para Claude: empezar por `CLAUDE.md`.
