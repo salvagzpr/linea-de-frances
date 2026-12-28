@@ -1,5 +1,10 @@
 # Novedades
 
+## 29/12/2026 · Vuelve el diseño anterior, sin tren
+- Regresan la placa azul, los círculos de colores y los botones claros. Fuera el cuaderno.
+- Ya no hay línea, vagón ni estaciones: la placa es la de una calle de París, y los números se llenan según avanza la lectura.
+- El vocabulario sigue igual, con este mismo aspecto.
+
 ## 28/12/2026 · Se llama Francés y tiene vocabulario
 - Nuevo nombre, nuevo logo con el mapa de Francia y diseño de cuaderno escolar francés. De noche, pizarra.
 - Apartado «Vocabulario», separado del libro: busca una palabra, muestra su definición y la guarda.
