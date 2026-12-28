@@ -1,5 +1,11 @@
 # Novedades
 
+## 28/12/2026 · Se llama Francés y tiene vocabulario
+- Nuevo nombre, nuevo logo con el mapa de Francia y diseño de cuaderno escolar francés. De noche, pizarra.
+- Apartado «Vocabulario», separado del libro: busca una palabra, muestra su definición y la guarda.
+- Las palabras son las mismas que en Idiomas: lo que guarde aquí aparece allí.
+- «Apuntar una palabra» desde cualquier lección, sin parar el audio. Sin conexión, se envía después.
+
 ## 28/12/2026 · Mismo funcionamiento en todas las lecciones
 - «Lectura seguida» por defecto en todas: el diálogo de principio a fin.
 - Al tocar el título, una frase o el ejercicio suena esa parte, y se elige qué pasa después: seguir, repetir, pausar o su turno.

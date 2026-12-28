@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Línea de francés</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0d3f9c">
-<link rel="manifest" href="manifest.webmanifest?v=1"><link rel="icon" href="icono-192.png?v=1"><link rel="apple-touch-icon" href="icono-192.png?v=1">
-<link rel="stylesheet" href="estilo.css?v=2"></head><body>
-<header id="wall"><div class="w"><div id="sign"><div><span id="num">Francés</span><h1 id="tit">Bienvenido a bordo</h1></div></div></div></header>
-<section id="taq" hidden><div class="w"><h2>Valide sus billetes</h2><p>Solo hace falta una vez. Pulse el botón, entre en su Drive y elija los dos archivos de la carpeta «Línea de francés»: juntos, o primero uno y después el otro. Se guardan en este dispositivo y la aplicación funciona ya sin conexión.</p>
+<title>Francés</title><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1b2a63">
+<link rel="manifest" href="manifest-3.webmanifest"><script src="logo.js?v=3"></script><link rel="icon" href="icono-192.png?v=3"><link rel="apple-touch-icon" href="icono-192.png?v=3">
+<link rel="stylesheet" href="estilo.css?v=3"></head><body>
+<header id="tapa"><div class="w"><div id="etq"><img src="icono-mapa.svg" alt=""><strong>Francés</strong></div>
+<nav aria-label="Apartados"><button data-ir="libro" aria-current="page">Libro</button><button data-ir="voc">Vocabulario</button></nav></div></header>
+<div id="hoja">
+<div id="libro">
+<section id="taq" hidden><div class="w"><h2>Prepare su cuaderno</h2><p>Solo hace falta una vez. Pulse el botón, entre en su Drive y elija los dos archivos de la carpeta «Línea de francés»: juntos, o primero uno y después el otro. Se guardan en este dispositivo y la aplicación funciona ya sin conexión.</p>
 <div class="bil" id="b1"><div><strong>Índice de lecciones</strong>indice-lecciones.json</div></div>
 <div class="bil" id="b2"><div><strong>Audio del curso</strong>El MP3 completo, de unos 110 MB</div></div>
 <label class="gr">Elegir archivos<input type="file" id="fs" multiple></label><p id="av" role="status"></p><div id="bar" hidden><i></i></div></div></section>
 <main id="pl" hidden><div class="w">
+<div id="sign"><span id="num">Lección</span><h1 id="tit">&nbsp;</h1></div>
 <button id="seg" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span><strong>Lectura seguida</strong>El diálogo de principio a fin</span></button>
-<p id="oe">O toque una parada para oír solo esa parte:</p>
+<p id="oe">O toque un número para oír solo esa parte:</p>
 <div id="line"><div id="stops"></div></div>
 <div id="now"><span id="st" role="status">&nbsp;</span><span id="tm"></span></div><div id="gap"></div>
 <input type="range" id="seek" min="0" max="100" step="0.1" value="0" aria-label="Posición en la lección">
@@ -20,14 +24,25 @@
 <button id="play" aria-label="Reproducir"><svg viewBox="0 0 24 24"><path id="ic" d="M7 4v16l13-8z"/></svg></button>
 <button id="nF" aria-label="Frase siguiente"><svg viewBox="0 0 24 24"><path d="M5 4v16l13-8z"/></svg><b>+5 s</b></button>
 <button id="nL" aria-label="Lección siguiente"><svg viewBox="0 0 24 24"><path d="M17 5h3v14h-3zM4 5v14l12-7z"/></svg></button></div>
+<button id="apunta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-5L16.6 3.6l3.8 3.8L9 18.8zM14.6 5.6l3.8 3.8"/></svg>Apuntar una palabra</button>
 <div class="opt"><fieldset><legend>Al acabar la parte elegida</legend><div class="seg" id="mode"></div><p id="hint"></p></fieldset>
 <fieldset><legend>Velocidad</legend><div class="seg" id="speed"></div></fieldset></div>
 <div id="more"><label><input type="checkbox" id="done">Lección terminada</label><label><input type="checkbox" id="chain">Seguir con la lección siguiente al acabar</label></div>
 </div></main>
-<section id="map" hidden><div class="w"><div id="top"><div><h2>Plano de las 100 lecciones</h2><p id="cnt"></p></div>
+<section id="map" hidden><div class="w"><div id="top"><div><h2>Las 100 lecciones</h2><p id="cnt"></p></div>
 <label>Ir a una lección (número o título)<input id="go" list="dl" autocomplete="off"><datalist id="dl"></datalist></label></div>
 <div id="wk"></div>
-<p id="foot">Cada fila es una semana; la parada cuadrada es la lección de repaso, que no trae ejercicio grabado. De los ejercicios solo está grabado el 1. Con teclado: espacio para reproducir, flechas para cambiar de frase o saltar 5 segundos. El progreso se guarda solo en este dispositivo.</p><details><summary>Audios guardados</summary><button id="otra">Volver a cargar los archivos</button></details></div></section>
+<p id="foot">Cada fila es una semana; la lección subrayada es de repaso y no trae ejercicio grabado. De los ejercicios solo está grabado el 1. Con teclado: espacio para reproducir, flechas para cambiar de frase o saltar 5 segundos. El progreso se guarda solo en este dispositivo.</p><details><summary>Audios guardados</summary><button id="otra">Volver a cargar los archivos</button></details></div></section>
+</div>
+<div id="voc" hidden><div class="w">
+<form id="bus" role="search"><label for="pal">Palabra en francés</label><div><input id="pal" type="search" lang="fr" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" maxlength="40"><button>Buscar</button></div></form>
+<p id="vav" role="status"></p><article id="res" hidden></article>
+<div id="lis"><div id="lcab"><h2>Mis palabras</h2><div class="seg" id="ord"><button data-v="n" aria-pressed="true">Recientes</button><button data-v="a" aria-pressed="false">A–Z</button></div></div><p id="vcn"></p><div id="pals"></div><button id="mas" hidden>Ver más</button></div>
+<section id="con" hidden><h2>Conecte su vocabulario</h2><p>Es el mismo de Idiomas. Abra Francés en un dispositivo ya conectado, entre en «Conectar otro dispositivo» y lea el código con la cámara, o pegue aquí el enlace.</p><div><input id="enl" aria-label="Enlace personal" autocomplete="off"><button id="une">Conectar</button></div></section>
+<details id="otro" hidden><summary>Conectar otro dispositivo</summary><p>Lea este código con la cámara del otro dispositivo. No lo comparta: quien lo tenga puede añadir palabras.</p><div id="qr"></div><button id="cop">Copiar el enlace</button></details>
+</div></div>
+</div>
 <script src="datos.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
+<script src="vocabulario.js?v=3"></script>
 </body></html>
