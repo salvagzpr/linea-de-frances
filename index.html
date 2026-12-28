@@ -2,31 +2,32 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Línea de francés</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0d3f9c">
 <link rel="manifest" href="manifest.webmanifest?v=1"><link rel="icon" href="icono-192.png?v=1"><link rel="apple-touch-icon" href="icono-192.png?v=1">
-<link rel="stylesheet" href="estilo.css?v=1"></head><body>
+<link rel="stylesheet" href="estilo.css?v=2"></head><body>
 <header id="wall"><div class="w"><div id="sign"><div><span id="num">Francés</span><h1 id="tit">Bienvenido a bordo</h1></div></div></div></header>
 <section id="taq" hidden><div class="w"><h2>Valide sus billetes</h2><p>Solo hace falta una vez. Pulse el botón, entre en su Drive y elija los dos archivos de la carpeta «Línea de francés»: juntos, o primero uno y después el otro. Se guardan en este dispositivo y la aplicación funciona ya sin conexión.</p>
 <div class="bil" id="b1"><div><strong>Índice de lecciones</strong>indice-lecciones.json</div></div>
 <div class="bil" id="b2"><div><strong>Audio del curso</strong>El MP3 completo, de unos 110 MB</div></div>
 <label class="gr">Elegir archivos<input type="file" id="fs" multiple></label><p id="av" role="status"></p><div id="bar" hidden><i></i></div></div></section>
 <main id="pl" hidden><div class="w">
-<div id="tabs"></div>
+<button id="seg" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span><strong>Lectura seguida</strong>El diálogo de principio a fin</span></button>
+<p id="oe">O toque una parada para oír solo esa parte:</p>
 <div id="line"><div id="stops"></div></div>
 <div id="now"><span id="st" role="status">&nbsp;</span><span id="tm"></span></div><div id="gap"></div>
 <input type="range" id="seek" min="0" max="100" step="0.1" value="0" aria-label="Posición en la lección">
 <div id="ctl">
 <button id="pL" aria-label="Lección anterior"><svg viewBox="0 0 24 24"><path d="M4 5h3v14H4zM20 5v14L8 12z"/></svg></button>
-<button id="pF" aria-label="Frase anterior o repetir esta"><svg viewBox="0 0 24 24"><path d="M19 4v16L6 12z"/></svg></button>
+<button id="pF" aria-label="Frase anterior o repetir esta"><svg viewBox="0 0 24 24"><path d="M19 4v16L6 12z"/></svg><b>−5 s</b></button>
 <button id="play" aria-label="Reproducir"><svg viewBox="0 0 24 24"><path id="ic" d="M7 4v16l13-8z"/></svg></button>
-<button id="nF" aria-label="Frase siguiente"><svg viewBox="0 0 24 24"><path d="M5 4v16l13-8z"/></svg></button>
+<button id="nF" aria-label="Frase siguiente"><svg viewBox="0 0 24 24"><path d="M5 4v16l13-8z"/></svg><b>+5 s</b></button>
 <button id="nL" aria-label="Lección siguiente"><svg viewBox="0 0 24 24"><path d="M17 5h3v14h-3zM4 5v14l12-7z"/></svg></button></div>
-<div class="opt"><fieldset><legend>Al acabar cada frase</legend><div class="seg" id="mode"></div><p id="hint"></p></fieldset>
+<div class="opt"><fieldset><legend>Al acabar la parte elegida</legend><div class="seg" id="mode"></div><p id="hint"></p></fieldset>
 <fieldset><legend>Velocidad</legend><div class="seg" id="speed"></div></fieldset></div>
 <div id="more"><label><input type="checkbox" id="done">Lección terminada</label><label><input type="checkbox" id="chain">Seguir con la lección siguiente al acabar</label></div>
 </div></main>
 <section id="map" hidden><div class="w"><div id="top"><div><h2>Plano de las 100 lecciones</h2><p id="cnt"></p></div>
 <label>Ir a una lección (número o título)<input id="go" list="dl" autocomplete="off"><datalist id="dl"></datalist></label></div>
 <div id="wk"></div>
-<p id="foot">Cada fila es una semana; la parada cuadrada es la lección de repaso, que no trae ejercicio grabado. El audio contiene el diálogo y el ejercicio 1. Con teclado: espacio para reproducir, flechas para cambiar de frase. El progreso se guarda solo en este dispositivo.</p><details><summary>Audios guardados</summary><button id="otra">Volver a cargar los archivos</button></details></div></section>
-<script src="datos.js?v=1"></script>
-<script src="app.js?v=1"></script>
+<p id="foot">Cada fila es una semana; la parada cuadrada es la lección de repaso, que no trae ejercicio grabado. De los ejercicios solo está grabado el 1. Con teclado: espacio para reproducir, flechas para cambiar de frase o saltar 5 segundos. El progreso se guarda solo en este dispositivo.</p><details><summary>Audios guardados</summary><button id="otra">Volver a cargar los archivos</button></details></div></section>
+<script src="datos.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body></html>
