@@ -20,7 +20,7 @@
 - Se precarga la lección siguiente y se conservan unas cuatro en memoria.
 
 ## Dos estados
-- **Lectura seguida** (`S.seg`), siempre al abrir una lección: el diálogo de principio a fin y se detiene. En las lecciones 1 a 6 y 8 a 13 es la lectura de corrido que trae el audio; en las demás, título y frases seguidas (`finSeg`). La pluma avanza en proporción al tiempo, de modo orientativo.
+- **Lectura seguida** (`S.seg`), siempre al abrir una lección: el diálogo de principio a fin y se detiene. En las lecciones 1 a 6 y 8 a 13 es la lectura de corrido que trae el audio; en las demás, título y frases seguidas (`finSeg`). Los números se llenan en proporción al tiempo, de modo orientativo.
 - **Parte elegida** (`S.i`), al tocar un número: título, frase o ejercicio. La barra y el tiempo se refieren solo a esa parte.
 
 ## Al acabar la parte elegida
