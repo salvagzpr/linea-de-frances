@@ -1,5 +1,9 @@
 # Novedades
 
+## 30/12/2026 · Apertura inmediata
+- Se abre al instante con lo guardado en el móvil, también con mala cobertura.
+- Los cambios nuevos se descargan por detrás y se ven en la siguiente apertura.
+
 ## 29/12/2026 · Vuelve el diseño anterior, sin tren
 - Regresan la placa azul, los círculos de colores y los botones claros. Fuera el cuaderno.
 - Ya no hay línea, vagón ni estaciones: la placa es la de una calle de París, y los números se llenan según avanza la lectura.
